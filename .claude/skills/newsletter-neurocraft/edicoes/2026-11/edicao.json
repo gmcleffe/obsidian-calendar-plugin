@@ -1,0 +1,294 @@
+{
+  "edicao": "2026-11",
+  "janela": {
+    "inicio": "2026-11-01",
+    "fim": "2026-11-30"
+  },
+  "status": "rascunho",
+  "assunto": "[Neurocraft.ai newsletter] IEA: a IA na energia esbarra no dado do equipamento",
+  "preheader": "World Energy Outlook 2026, McKinsey, NTT Data e SAP + Microsoft: o que muda para quem opera ativos.",
+  "editorial": "A IEA publicou em 19/11 o World Energy Outlook 2026. Entre a crise no Estreito de Ormuz e a corrida por data centers, o relatório registra algo que vemos em campo: a IA rende quando há dado confiável sobre o ativo, e boa parte dos equipamentos ainda não gera esse dado. Abaixo, dois pontos do relatório e três leituras do mês que chegam à mesma conclusão.",
+  "secoes": [
+    {
+      "tipo": "mapa",
+      "titulo": "🗺️ O mês em um mapa",
+      "centro": "Antes do agente, o dado do ativo",
+      "ramos": [
+        {
+          "titulo": "IEA: IA na energia",
+          "icone": "💡",
+          "cor": "verde",
+          "pontos": [
+            "Data centers: 1,7% da eletricidade, dobram até 2030",
+            "Ganho vem de apoio à decisão sobre o processo atual",
+            "Barreira: equipamento pouco digitalizado"
+          ]
+        },
+        {
+          "titulo": "IEA: ativos existentes",
+          "icone": "🛢️",
+          "cor": "verde",
+          "pontos": [
+            "~90% do capex upstream repõe declínio de campos",
+            "15 milhões de km de linhas a modernizar em 10 anos"
+          ]
+        },
+        {
+          "titulo": "Processo antes da IA",
+          "icone": "🧭",
+          "cor": "laranja",
+          "pontos": [
+            "McKinsey: previsão ruim automatizada segue ruim",
+            "NTT Data: comece por processo com dado estruturado"
+          ]
+        },
+        {
+          "titulo": "SAP + Microsoft",
+          "icone": "🔗",
+          "cor": "azul",
+          "pontos": [
+            "Dados do SAP no Fabric, sem cópia"
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "numeros",
+      "titulo": "Números",
+      "itens": [
+        {
+          "valor": "1,7%",
+          "rotulo": "da eletricidade mundial vai para data centers",
+          "cor": "verde",
+          "fonte": {
+            "nome": "IEA",
+            "url": "https://www.iea.org/reports/world-energy-outlook-2026/overview-and-key-findings"
+          }
+        },
+        {
+          "valor": "~90%",
+          "rotulo": "do investimento upstream compensa declínio de campos",
+          "cor": "laranja",
+          "fonte": {
+            "nome": "IEA",
+            "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary"
+          }
+        },
+        {
+          "valor": "2.000+",
+          "rotulo": "ciberataques por semana a empresas de energia (2025)",
+          "cor": "azul",
+          "fonte": {
+            "nome": "IEA",
+            "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary"
+          }
+        }
+      ]
+    },
+    {
+      "tipo": "movimentos",
+      "rotulo": "IEA · World Energy Outlook 2026",
+      "cor": "verde",
+      "titulo": "IA na energia: o limite é o dado do equipamento",
+      "itens": [
+        {
+          "titulo": "IA na energia: o limite é o dado do equipamento",
+          "resumo": "A IEA dedica um quadro ao tema. O consumo dos data centers subiu cerca de 15% em 2025, ainda é 1,7% da eletricidade mundial e dobra até 2030, para 1.000 TWh. No setor de energia, a agência vê o ganho da IA como uma camada de processamento de dados e apoio à decisão sobre processos que já existem. As barreiras que ela lista: falta de competências, regulação que prioriza segurança e lacunas na digitalização dos equipamentos.",
+          "grafico": {
+            "titulo": "Capacidade global de data centers (GW)",
+            "barras": [
+              {
+                "rotulo": "Hoje",
+                "valor": 120,
+                "texto": "120 GW"
+              },
+              {
+                "rotulo": "2030, cenário de políticas declaradas",
+                "valor": 240,
+                "texto": "240 GW"
+              }
+            ],
+            "legenda": "Redesenhado pela NeuroCraft. Mais de três quartos da nova capacidade serve a IA.",
+            "fonte": {
+              "nome": "IEA, WEO 2026",
+              "url": "https://www.iea.org/reports/world-energy-outlook-2026/overview-and-key-findings"
+            }
+          },
+          "so_what": "Antes de escolher modelo, vale saber quais ativos geram dado confiável. É nessa etapa que a maioria dos projetos trava.",
+          "fonte": {
+            "nome": "IEA: World Energy Outlook 2026",
+            "url": "https://www.iea.org/reports/world-energy-outlook-2026"
+          },
+          "data": "2026-11-19",
+          "links_extras": [
+            {
+              "nome": "Visão geral e principais conclusões",
+              "url": "https://www.iea.org/reports/world-energy-outlook-2026/overview-and-key-findings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "movimentos",
+      "rotulo": "IEA · Ativos existentes",
+      "cor": "verde",
+      "titulo": "O capital vai para manter o que já existe",
+      "itens": [
+        {
+          "titulo": "O capital vai para manter o que já existe",
+          "resumo": "Dos US$ 540 bilhões investidos por ano em upstream de petróleo e gás nos últimos cinco anos, quase 90% serviram para compensar o declínio de campos em produção. Na rede elétrica, a IEA estima 15 milhões de km de linhas a substituir ou modernizar em dez anos, além de 25 milhões de km novos, com transformadores e cabos em falta.",
+          "so_what": "Quando a maior parte do capital mantém ativo em operação, prever falha e priorizar intervenção vira decisão de capital. Com 2.000 ciberataques por semana no setor, governança do dado entra na mesma conta.",
+          "fonte": {
+            "nome": "IEA: WEO 2026, sumário executivo",
+            "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary"
+          },
+          "data": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "tipo": "movimentos",
+      "rotulo": "McKinsey · NTT Data",
+      "cor": "laranja",
+      "titulo": "Processo antes do agente",
+      "itens": [
+        {
+          "titulo": "Planejamento com agentes, mas a partir de uma previsão melhor",
+          "resumo": "A QuantumBlack, da McKinsey, propõe juntar modelos de previsão a agentes que investigam anomalias, explicam o que mudou e preparam cenários. O alerta do texto: automatizar um processo que produz previsão ruim só entrega previsão ruim mais rápido.",
+          "so_what": "Estoque de segurança alto costuma ser falta de confiança na previsão. Em demanda ou em manutenção, a melhoria começa no dado de entrada.",
+          "fonte": {
+            "nome": "McKinsey: Reinventing business planning with agentic AI",
+            "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/reinventing-business-planning-with-agentic-ai"
+          },
+          "data": "2026-11-10"
+        },
+        {
+          "titulo": "A vantagem está no sistema de decisão",
+          "resumo": "Para Carlos Company Ros, da NTT DATA, as empresas vão competir pela qualidade do sistema de decisão, mais do que pela quantidade de IA. A recomendação é começar por processos com valor concreto, dados estruturados e patrocínio executivo.",
+          "so_what": "Se o processo escolhido não tem dado estruturado nem dono na diretoria, a PoC não passa da apresentação.",
+          "fonte": {
+            "nome": "Bloomberg Línea: NTT DATA",
+            "url": "https://www.bloomberglinea.com.br/2026/11/25/a-vantagem-competitiva-da-ia-esta-na-reformulacao-das-operacoes-ntt-data/"
+          },
+          "data": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "tipo": "movimentos",
+      "rotulo": "SAP · Microsoft",
+      "cor": "azul",
+      "titulo": "Dados do SAP no Fabric, sem cópia",
+      "itens": [
+        {
+          "titulo": "Dados do SAP no Fabric, sem cópia",
+          "resumo": "Em 20/11, a SAP detalhou a integração anunciada no Microsoft Ignite: o SAP Business Data Cloud Connect for Microsoft Fabric une os dados dos dois ambientes sem duplicação, e agentes do Copilot Studio passam a delegar tarefas de SAP aos agentes Joule pelo protocolo A2A.",
+          "so_what": "Para quem ainda vai sair do SAP ECC, a base de dados para IA pode ser desenhada junto com a migração, e não refeita depois dela.",
+          "fonte": {
+            "nome": "SAP News Center",
+            "url": "https://news.sap.com/2026/11/how-sap-microsoft-innovate-deliver-ai-value-enterprise/"
+          },
+          "data": "2026-11-20",
+          "links_extras": [
+            {
+              "nome": "Vídeo: RISE with SAP explicado (54 min, em inglês)",
+              "url": "https://www.youtube.com/watch?v=lFvYACbyqDc",
+              "icone": "🎥"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "deepdive",
+      "rotulo": "NeuroCraft",
+      "cor": "dourado",
+      "titulo": "Como começamos",
+      "passos": [
+        "Você responde com o ativo ou processo que quer testar.",
+        "Mapeamos o dado que ele já gera e o que falta. Se o caso couber nos programas da Microsoft, levamos a ela.",
+        "A PoC começa pela métrica e pode sair gratuita ou financiada para você, mediante avaliação."
+      ],
+      "destaque": "🎯 Sem dado confiável no início, não há resultado para provar no fim.",
+      "fontes": [
+        {
+          "nome": "Microsoft Azure Blog — Azure Accelerate",
+          "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-accelerate-fueling-transformation-with-experts-and-investments-across-your-cloud-and-ai-journey/"
+        }
+      ]
+    }
+  ],
+  "cta": {
+    "texto": "✉️ Falar com o Guilherme",
+    "texto_topo": "Quero avaliar meu caso →",
+    "pergunta": "Qual ativo da sua operação ainda não gera dado confiável?",
+    "apoio": "Responda em uma linha. A gente avalia o caminho e se cabe nos programas da Microsoft.",
+    "url": "mailto:Guilherme.Cleffe@neurocraft.ai?subject=Quero%20avaliar%20meu%20caso%20de%20dados&body=Ol%C3%A1%20Guilherme%2C%0A%0AO%20ativo%20ou%20processo%20que%20queremos%20testar%20%C3%A9%3A%20"
+  },
+  "cortes": [
+    {
+      "marca": "bizmetric",
+      "item": "Sem anúncio público da Bizmetric na janela",
+      "url": "https://www.bizmetric.ai/",
+      "motivo": "Regra do silêncio: nada relevante e público no mês."
+    },
+    {
+      "marca": "vexta",
+      "item": "Bloco Vexta",
+      "url": "https://vexta.lat/en/",
+      "motivo": "Tema vetado desde 30/09 (timing de publicação)."
+    },
+    {
+      "marca": "datamint",
+      "item": "Bloco da parceira de ontologia",
+      "url": "https://datamint.com.br/pt/",
+      "motivo": "Nome vetado desde 08/10."
+    },
+    {
+      "marca": "neurocraft",
+      "item": "Lançamento próprio da NeuroCraft (novembro)",
+      "url": "",
+      "motivo": "Lançamento próprio: só entra com liberação explícita do editor."
+    },
+    {
+      "item": "IEA: crise de Ormuz, preços e produtores das Américas",
+      "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary",
+      "motivo": "Fora do núcleo de dados e IA; trecho cita país vetado."
+    },
+    {
+      "item": "WEF: New Economy Skills for the Energy and Resource Transition (10/11)",
+      "url": "https://www.weforum.org/publications/new-economy-skills-skills-for-the-energy-and-resource-transition/",
+      "motivo": "Salvo na agenda; não aprovado pelo editor em 29/11."
+    },
+    {
+      "item": "McKinsey Inside the Strategy Room: CFOs e IA (podcast)",
+      "url": "",
+      "motivo": "Salvo na agenda; não aprovado pelo editor em 29/11."
+    },
+    {
+      "item": "Vídeo: A IA de vendas do G4 (Bruno Nardon)",
+      "url": "https://www.youtube.com/watch?v=1pt91-anDIA",
+      "motivo": "Salvo na agenda; não aprovado pelo editor em 29/11 (tema de vendas)."
+    },
+    {
+      "item": "Vídeo: Gödel, Escher, Bach (Spencer Baum)",
+      "url": "",
+      "motivo": "Salvo na agenda; não aprovado pelo editor em 29/11."
+    },
+    {
+      "item": "Brazil Journal: maior campanha da história do Serviço Geológico do Brasil",
+      "url": "",
+      "motivo": "Salvo na agenda; editor optou por deixar fora em 29/11."
+    }
+  ],
+  "marcas_avaliadas": [
+    "neurocraft",
+    "bizmetric",
+    "vexta",
+    "datamint"
+  ],
+  "chapeu": "World Energy Outlook 2026",
+  "titulo_hero": "A IA chegou ao setor de energia. O dado do equipamento, ainda não.",
+  "subtitulo": "Quatro leituras de novembro e o que fazer com elas."
+}
